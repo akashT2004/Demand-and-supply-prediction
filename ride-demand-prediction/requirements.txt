@@ -1,0 +1,12 @@
+pandas
+numpy
+scikit-learn
+xgboost
+joblib
+SQLAlchemy
+psycopg2-binary
+geopy
+matplotlib
+seaborn
+fastapi
+uvicorn
